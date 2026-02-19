@@ -1,0 +1,14 @@
+*.iws
+*.iml
+out/
+.idea
+
+### Build Tools (Maven/Gradle) ###
+target/
+build/
+.gradle/
+bin/
+# Keep the wrapper, but ignore its temp files
+!gradle/wrapper/gradle-wrapper.jar
+!mvnw
+!.mvn/wrapper/maven-wrapper.jargt

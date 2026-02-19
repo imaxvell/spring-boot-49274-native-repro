@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: repro-49274
+  http:
+    clients:
+      connect-timeout: 5s
+      read-timeout: 5s
+    serviceclient:
+      myclient:
+        base-url: http://example.com
